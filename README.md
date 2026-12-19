@@ -1,6 +1,6 @@
 # WCDMA Scrambling Codes in MATLAB
 
-MATLAB simulation of a **two-cell WCDMA downlink** that shows why scrambling codes are needed on top of channelization (Walsh/OVSF) codes. Built from the *Advanced Cellular Systems* practical session 4 (WCDMA, scrambling code).
+MATLAB simulation of a **two-cell WCDMA downlink** that shows why scrambling codes are needed on top of channelization (Walsh/OVSF) codes.
 
 | Scenario | Script | Average BER |
 |---|---|---|
