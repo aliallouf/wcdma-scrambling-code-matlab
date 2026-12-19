@@ -37,6 +37,20 @@ C1 · S1 · rx = d11 + (S1·S2) · d21 + ...
 
 The interference is now multiplied by the noise-like product `S1·S2`, so over a symbol of 8 chips it averages toward zero instead of adding coherently. Errors only occur when this residual happens to exceed the signal term, which is rare, hence 0.0349.
 
+## Simulation plots
+
+Signals plotted by the lab scripts (first 8 bits shown): user data, Walsh codes, spread signals, each cell's transmitted signal, then the received signal, the despread signals and the recovered bits. Figures are from the course slides.
+
+### Without scrambling
+
+![Transmit side, no scrambling](images/without_scrambling_tx.png)
+![Receive side, no scrambling](images/without_scrambling_rx.png)
+
+### With scrambling
+
+![Transmit side, with scrambling](images/with_scrambling_tx.png)
+![Receive side, with scrambling](images/with_scrambling_rx.png)
+
 ## Running the code
 
 **Requirements:** MATLAB with the **Communications Toolbox** (uses `comm.WalshCode`, `comm.PNSequence`, `comm.ErrorRate`). It also works in [MATLAB Online](https://matlab.mathworks.com/).
@@ -65,6 +79,7 @@ Both scripts follow the same pipeline:
 ```
 wcdma-scrambling-code-matlab/
 ├── README.md
+├── images/          (TX/RX plots from the course slides)
 └── src/
     ├── wcdma_without_scrambling.m
     └── wcdma_with_scrambling.m
