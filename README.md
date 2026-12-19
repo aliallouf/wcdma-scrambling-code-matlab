@@ -84,7 +84,3 @@ wcdma-scrambling-code-matlab/
     ├── wcdma_without_scrambling.m
     └── wcdma_with_scrambling.m
 ```
-
-## Credits
-
-Practical session prepared by Eng. Mosab Ijbara and later revised and presented by Eng. Ali Donia, for the *Advanced Cellular Systems* course.
